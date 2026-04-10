@@ -35,11 +35,11 @@ export default function GlowButton({
 
   const variantClasses = {
     primary:
-      "bg-gradient-to-r from-accent to-violet text-white font-semibold hover:shadow-[0_0_30px_rgba(0,212,255,0.4)] hover:scale-105",
+      "bg-accent text-white font-semibold hover:bg-accent/90 hover:shadow-[0_4px_20px_rgba(200,16,46,0.35)] hover:scale-105",
     ghost:
-      "border border-white/20 text-white hover:border-accent/50 hover:bg-white/5 hover:shadow-[0_0_20px_rgba(0,212,255,0.15)]",
+      "border border-gray-300 text-gray-700 hover:border-accent/50 hover:text-accent hover:bg-accent/5 hover:shadow-[0_4px_12px_rgba(200,16,46,0.10)]",
     outline:
-      "relative border border-transparent bg-clip-padding text-white font-semibold",
+      "relative border border-transparent bg-clip-padding text-gray-900 font-semibold",
   };
 
   const baseClasses = `inline-flex items-center gap-2 rounded-full font-body transition-all duration-300 cursor-pointer ${sizeClasses[size]} ${variantClasses[variant]} ${disabled ? "opacity-50 cursor-not-allowed" : ""} ${className}`;

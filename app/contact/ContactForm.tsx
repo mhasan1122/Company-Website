@@ -62,8 +62,8 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="p-6 md:p-8 rounded-2xl border border-white/5 bg-surface/60">
-      <h2 className="font-heading font-bold text-white text-xl mb-2">Tell Us About Your Project</h2>
+    <div className="p-6 md:p-8 rounded-2xl border border-gray-200 bg-white shadow-sm">
+      <h2 className="font-heading font-bold text-gray-900 text-xl mb-2">Tell Us About Your Project</h2>
       <p className="text-muted text-sm font-body mb-8">
         Fill in the details below and we&apos;ll get back to you with a free consultation.
       </p>
@@ -79,11 +79,11 @@ export default function ContactForm() {
               type="text"
               required
               placeholder="Your name"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body placeholder:text-gray-400 focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200"
             />
           </div>
           <div>
-            <label htmlFor="email" className="block text-white/60 text-xs font-body font-medium mb-2 uppercase tracking-wide">
+            <label htmlFor="email" className="block text-gray-600 text-xs font-body font-medium mb-2 uppercase tracking-wide">
               Email Address *
             </label>
             <input
@@ -91,57 +91,57 @@ export default function ContactForm() {
               type="email"
               required
               placeholder="you@company.com"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body placeholder:text-gray-400 focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200"
             />
           </div>
         </div>
 
         <div>
-          <label htmlFor="phone" className="block text-white/60 text-xs font-body font-medium mb-2 uppercase tracking-wide">
+          <label htmlFor="phone" className="block text-gray-600 text-xs font-body font-medium mb-2 uppercase tracking-wide">
             Phone Number
           </label>
           <input
             id="phone"
             type="tel"
             placeholder="+880 1XX XXXX XXXX"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+            className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body placeholder:text-gray-400 focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200"
           />
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="project-type" className="block text-white/60 text-xs font-body font-medium mb-2 uppercase tracking-wide">
+            <label htmlFor="project-type" className="block text-gray-600 text-xs font-body font-medium mb-2 uppercase tracking-wide">
               Project Type *
             </label>
             <select
               id="project-type"
               required
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
+              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200 appearance-none"
             >
-              <option value="" className="bg-surface">Select type...</option>
+              <option value="" className="bg-white">Select type...</option>
               {projectTypes.map((t) => (
-                <option key={t} value={t} className="bg-surface">{t}</option>
+                <option key={t} value={t} className="bg-white">{t}</option>
               ))}
             </select>
           </div>
           <div>
-            <label htmlFor="budget" className="block text-white/60 text-xs font-body font-medium mb-2 uppercase tracking-wide">
+            <label htmlFor="budget" className="block text-gray-600 text-xs font-body font-medium mb-2 uppercase tracking-wide">
               Budget Range
             </label>
             <select
               id="budget"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
+              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200 appearance-none"
             >
-              <option value="" className="bg-surface">Select range...</option>
+              <option value="" className="bg-white">Select range...</option>
               {budgetRanges.map((r) => (
-                <option key={r} value={r} className="bg-surface">{r}</option>
+                <option key={r} value={r} className="bg-white">{r}</option>
               ))}
             </select>
           </div>
         </div>
 
         <div>
-          <label htmlFor="message" className="block text-white/60 text-xs font-body font-medium mb-2 uppercase tracking-wide">
+          <label htmlFor="message" className="block text-gray-600 text-xs font-body font-medium mb-2 uppercase tracking-wide">
             Project Details *
           </label>
           <textarea
@@ -149,14 +149,14 @@ export default function ContactForm() {
             required
             rows={5}
             placeholder="Tell us about your project — what are you building, what problem does it solve, and what's your timeline?"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 resize-none leading-relaxed"
+            className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm font-body placeholder:text-gray-400 focus:outline-none focus:border-accent/50 focus:bg-white transition-all duration-200 resize-none leading-relaxed"
           />
         </div>
 
         <button
           type="submit"
           disabled={formState === "loading"}
-          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-r from-accent to-violet text-white font-heading font-semibold text-sm hover:opacity-90 hover:shadow-[0_0_30px_rgba(0,212,255,0.3)] disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-300"
+          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-r from-accent to-violet text-white font-heading font-semibold text-sm hover:opacity-90 hover:shadow-[0_0_30px_rgba(200,16,46,0.3)] disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-300"
         >
           {formState === "loading" ? (
             <>
@@ -171,7 +171,7 @@ export default function ContactForm() {
           )}
         </button>
 
-        <p className="text-center text-white/30 text-xs font-body">
+        <p className="text-center text-gray-400 text-xs font-body">
           By submitting, you agree to our Privacy Policy. No spam, ever.
         </p>
       </form>

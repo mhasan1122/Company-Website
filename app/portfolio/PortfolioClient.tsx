@@ -14,7 +14,7 @@ export default function PortfolioClient() {
   return (
     <div>
       {/* Sticky filter bar */}
-      <div className="sticky top-16 z-40 bg-primary/90 backdrop-blur-md border-b border-white/5 py-4">
+      <div className="sticky top-16 z-40 bg-white/95 backdrop-blur-md border-b border-gray-200 py-4">
         <div className="max-w-7xl mx-auto px-6">
           <ProjectFilter active={activeCategory} onChange={setActiveCategory} />
         </div>
@@ -28,7 +28,7 @@ export default function PortfolioClient() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
         >
-          Showing <span className="text-white">{filtered.length}</span> projects
+          Showing <span className="text-gray-900">{filtered.length}</span> projects
           {activeCategory !== "All" && (
             <> in <span className="text-accent">{activeCategory}</span></>
           )}

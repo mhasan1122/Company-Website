@@ -6,7 +6,7 @@ import GlowButton from "@/components/ui/GlowButton";
 
 const codeLines = [
   { text: "// Searching for page...", color: "text-muted" },
-  { text: "const page = await fetch(url);", color: "text-violet-400" },
+  { text: "const page = await fetch(url);", color: "text-red-400" },
   { text: "// ERROR: 404 Not Found", color: "text-red-400" },
   { text: "if (page === null) {", color: "text-white/60" },
   { text: '  throw new Error("Lost in Code");', color: "text-red-400" },
@@ -16,7 +16,7 @@ const codeLines = [
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center pt-16 px-6">
+    <div className="min-h-screen flex items-center justify-center pt-16 px-6 bg-white">
       <div className="max-w-2xl w-full text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -30,7 +30,7 @@ export default function NotFound() {
               style={{
                 fontSize: "clamp(6rem, 20vw, 12rem)",
                 color: "transparent",
-                WebkitTextStroke: "2px rgba(0, 212, 255, 0.15)",
+                WebkitTextStroke: "2px rgba(200, 16, 46, 0.15)",
                 lineHeight: 1,
               }}
             >
@@ -45,12 +45,12 @@ export default function NotFound() {
           </div>
 
           {/* Code block */}
-          <div className="p-6 rounded-2xl border border-white/5 bg-surface/60 text-left mb-8 font-mono text-sm">
+          <div className="p-6 rounded-2xl border border-gray-200 bg-gray-900 text-left mb-8 font-mono text-sm shadow-md">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-3 h-3 rounded-full bg-red-500/60" />
-              <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
-              <div className="w-3 h-3 rounded-full bg-green-500/60" />
-              <span className="ml-2 text-white/20 text-xs font-body">error.log</span>
+              <div className="w-3 h-3 rounded-full bg-red-500/80" />
+              <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
+              <div className="w-3 h-3 rounded-full bg-green-500/80" />
+              <span className="ml-2 text-white/30 text-xs font-body">error.log</span>
             </div>
             {codeLines.map((line, i) => (
               <motion.div
@@ -70,7 +70,7 @@ export default function NotFound() {
             />
           </div>
 
-          <h1 className="font-heading font-bold text-white text-2xl mb-3">
+          <h1 className="font-heading font-bold text-gray-900 text-2xl mb-3">
             This page doesn&apos;t exist
           </h1>
           <p className="text-muted text-base font-body mb-8 max-w-md mx-auto">

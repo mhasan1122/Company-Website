@@ -88,7 +88,10 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="font-body bg-primary text-text antialiased">
+      <body
+        className="font-body bg-primary text-text antialiased"
+        suppressHydrationWarning
+      >
         <LoadingScreen />
         <Navbar />
         <main>{children}</main>

@@ -49,8 +49,8 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(0,212,255,0.07),transparent)]" />
+      <section className="relative pt-32 pb-20 overflow-hidden bg-white">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(200,16,46,0.06),transparent)]" />
         <div className="max-w-7xl mx-auto px-6 relative">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -58,7 +58,7 @@ export default function AboutPage() {
                 Our Story
               </span>
               <h1
-                className="font-heading font-bold text-white mb-6 leading-tight"
+                className="font-heading font-bold text-gray-900 mb-6 leading-tight"
                 style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)" }}
               >
                 We Build Software<br />
@@ -68,7 +68,7 @@ export default function AboutPage() {
                 Founded in 2020 in Dhaka, Bangladesh, Kawaii Advanced Technology & Solution Ltd. was born from a simple belief: that quality and innovation are not mutually exclusive — they&apos;re inseparable.
               </p>
               <p className="text-muted text-base font-body leading-relaxed mb-8">
-                We started as a small team of passionate engineers and have grown into a full-service software development company trusted by clients across 5+ countries. Our tagline — <em className="text-white/80">&quot;Quality Innovation is the Key&quot;</em> — is not just marketing; it&apos;s how we approach every sprint, every decision, and every deployment.
+                We started as a small team of passionate engineers and have grown into a full-service software development company trusted by clients across 5+ countries. Our tagline — <em className="text-gray-700">&quot;Quality Innovation is the Key&quot;</em> — is not just marketing; it&apos;s how we approach every sprint, every decision, and every deployment.
               </p>
               <GlowButton href="/contact" variant="primary">
                 Work With Us <ArrowRight size={16} />
@@ -81,11 +81,11 @@ export default function AboutPage() {
                 { value: "2020", label: "Year Founded", color: "text-accent" },
                 { value: "5+", label: "Countries Served", color: "text-violet" },
                 { value: "50+", label: "Projects Completed", color: "text-accent" },
-                { value: "100%", label: "Client Satisfaction", color: "text-emerald-400" },
+                { value: "100%", label: "Client Satisfaction", color: "text-gray-900" },
               ].map((stat) => (
                 <div
                   key={stat.label}
-                  className="p-6 rounded-2xl border border-white/5 bg-surface/60 text-center"
+                  className="p-6 rounded-2xl border border-gray-200 bg-white text-center shadow-sm"
                 >
                   <div className={`font-heading font-bold text-3xl mb-1 ${stat.color}`}>
                     {stat.value}
@@ -99,7 +99,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission & Values */}
-      <section className="py-16 md:py-24 bg-surface/30">
+      <section className="py-16 md:py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
             overline="Mission & Values"
@@ -124,9 +124,9 @@ export default function AboutPage() {
                 desc: "Quality first. Client success above all. Continuous learning. Radical transparency. Long-term thinking over short-term gains.",
               },
             ].map((item, i) => (
-              <div key={i} className="p-6 rounded-2xl border border-white/5 bg-surface/40">
+              <div key={i} className="p-6 rounded-2xl border border-gray-200 bg-white shadow-sm">
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="font-heading font-semibold text-white text-lg mb-3">{item.title}</h3>
+                <h3 className="font-heading font-semibold text-gray-900 text-lg mb-3">{item.title}</h3>
                 <p className="text-muted text-sm font-body leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -147,7 +147,7 @@ export default function AboutPage() {
       </section>
 
       {/* Leadership */}
-      <section className="py-16 md:py-24 bg-surface/30">
+      <section className="py-16 md:py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
             overline="Leadership"
@@ -168,14 +168,14 @@ export default function AboutPage() {
       </section>
 
       {/* Sister company */}
-      <section className="py-12 bg-surface/50 border-t border-b border-white/5">
+      <section className="py-12 bg-white border-t border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-muted text-sm font-body text-center sm:text-left">
             A proud sister concern of the{" "}
-            <span className="text-white font-semibold">Kawaii Group</span> —
+            <span className="text-gray-900 font-semibold">Kawaii Group</span> —
             a diversified holding company with interests in technology, media, and education.
           </p>
-          <span className="px-4 py-1.5 rounded-full border border-white/10 bg-white/3 text-white/50 text-xs font-body shrink-0">
+          <span className="px-4 py-1.5 rounded-full border border-gray-200 bg-gray-100 text-gray-500 text-xs font-body shrink-0">
             Kawaii Group
           </span>
         </div>

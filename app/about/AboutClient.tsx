@@ -12,7 +12,7 @@ export default function AboutClient({ milestones }: { milestones: Milestone[] })
   return (
     <div className="relative">
       {/* Vertical line */}
-      <div className="absolute left-[19px] md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-accent/40 via-violet/20 to-transparent" />
+      <div className="absolute left-[19px] md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-accent/40 via-accent/10 to-transparent" />
 
       <div className="space-y-8">
         {milestones.map((m, i) => {
@@ -35,10 +35,10 @@ export default function AboutClient({ milestones }: { milestones: Milestone[] })
 
               {/* Content — offset for mobile */}
               <div className={`ml-14 md:ml-0 md:w-[calc(50%-2rem)] ${isLeft ? "md:pr-8 md:text-right" : "md:pl-8"}`}>
-                <div className="p-5 rounded-xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-200">
+                <div className="p-5 rounded-xl border border-gray-200 bg-white hover:border-accent/20 transition-all duration-200 shadow-sm">
                   <div className="flex items-center gap-2 mb-2 flex-wrap">
                     <span className="text-accent text-xs font-heading font-bold">{m.year}</span>
-                    <h3 className="font-heading font-semibold text-white text-sm">{m.title}</h3>
+                    <h3 className="font-heading font-semibold text-gray-900 text-sm">{m.title}</h3>
                   </div>
                   <p className="text-muted text-xs font-body leading-relaxed">{m.desc}</p>
                 </div>

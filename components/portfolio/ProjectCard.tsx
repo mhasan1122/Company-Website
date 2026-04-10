@@ -18,8 +18,8 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.95 }}
       transition={{ duration: 0.4, delay: index * 0.05 }}
-      className="group relative rounded-2xl overflow-hidden border border-white/5 hover:border-white/10 bg-surface/60 transition-all duration-300"
-      whileHover={{ y: -6, boxShadow: "0 0 30px rgba(0,212,255,0.1)" }}
+      className="group relative rounded-2xl overflow-hidden border border-gray-200 hover:border-accent/20 bg-white transition-all duration-300 shadow-sm"
+      whileHover={{ y: -6, boxShadow: "0 8px 32px rgba(200,16,46,0.10)" }}
     >
       {/* Thumbnail */}
       <div className={`relative h-52 bg-gradient-to-br ${project.gradient} overflow-hidden`}>
@@ -45,7 +45,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
 
         {/* Year */}
         <div className="absolute top-3 right-3">
-          <span className="text-white/40 text-[10px] font-body">{project.year}</span>
+          <span className="text-white/60 text-[10px] font-body">{project.year}</span>
         </div>
 
         {/* Hover overlay */}
@@ -60,8 +60,8 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       </div>
 
       {/* Content */}
-      <div className="p-5">
-        <h3 className="font-heading font-semibold text-white text-base mb-2 group-hover:text-accent transition-colors duration-200 line-clamp-1">
+      <div className="p-5 bg-white">
+        <h3 className="font-heading font-semibold text-gray-900 text-base mb-2 group-hover:text-accent transition-colors duration-200 line-clamp-1">
           {project.title}
         </h3>
         <p className="text-muted text-xs font-body leading-relaxed mb-3 line-clamp-2">
@@ -71,13 +71,13 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
           {project.tags.slice(0, 4).map((tag) => (
             <span
               key={tag}
-              className="px-2 py-0.5 rounded-full bg-white/5 border border-white/8 text-white/40 text-[10px] font-body"
+              className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-gray-500 text-[10px] font-body"
             >
               {tag}
             </span>
           ))}
           {project.tags.length > 4 && (
-            <span className="px-2 py-0.5 rounded-full bg-white/5 border border-white/8 text-white/30 text-[10px] font-body">
+            <span className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-gray-400 text-[10px] font-body">
               +{project.tags.length - 4}
             </span>
           )}

@@ -12,14 +12,14 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-16 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(0,212,255,0.06),transparent)]" />
+      <section className="relative pt-32 pb-16 overflow-hidden bg-white">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(200,16,46,0.06),transparent)]" />
         <div className="max-w-7xl mx-auto px-6 text-center relative">
           <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-accent/20 bg-accent/5">
             Get In Touch
           </span>
           <h1
-            className="font-heading font-bold text-white mb-4 leading-tight"
+            className="font-heading font-bold text-gray-900 mb-4 leading-tight"
             style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)" }}
           >
             Let&apos;s Build{" "}
@@ -43,8 +43,8 @@ export default function ContactPage() {
             {/* Info — takes 2/5 */}
             <div className="lg:col-span-2 space-y-6">
               {/* Contact info */}
-              <div className="p-6 rounded-2xl border border-white/5 bg-surface/60">
-                <h3 className="font-heading font-semibold text-white text-lg mb-5">
+              <div className="p-6 rounded-2xl border border-gray-200 bg-white shadow-sm">
+                <h3 className="font-heading font-semibold text-gray-900 text-lg mb-5">
                   Contact Information
                 </h3>
                 <div className="space-y-4">
@@ -57,7 +57,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-white/40 text-xs font-body mb-0.5">Email</p>
-                      <p className="text-white text-sm font-body group-hover:text-accent transition-colors">
+                      <p className="text-gray-900 text-sm font-body group-hover:text-accent transition-colors">
                         info@kawaiibd.com
                       </p>
                     </div>
@@ -70,8 +70,8 @@ export default function ContactPage() {
                       <Phone size={18} className="text-accent" />
                     </div>
                     <div>
-                      <p className="text-white/40 text-xs font-body mb-0.5">Phone</p>
-                      <p className="text-white text-sm font-body group-hover:text-accent transition-colors">
+                      <p className="text-gray-500 text-xs font-body mb-0.5">Phone</p>
+                      <p className="text-gray-900 text-sm font-body group-hover:text-accent transition-colors">
                         +880 2-55123797
                       </p>
                     </div>
@@ -81,8 +81,8 @@ export default function ContactPage() {
                       <MapPin size={18} className="text-accent" />
                     </div>
                     <div>
-                      <p className="text-white/40 text-xs font-body mb-0.5">Office</p>
-                      <p className="text-white text-sm font-body leading-relaxed">
+                      <p className="text-gray-500 text-xs font-body mb-0.5">Office</p>
+                      <p className="text-gray-900 text-sm font-body leading-relaxed">
                         H-11 (2nd Floor), Block-B,<br />
                         Main Road, Banasree, Rampura,<br />
                         Dhaka, Bangladesh
@@ -109,8 +109,8 @@ export default function ContactPage() {
               </div>
 
               {/* Map placeholder */}
-              <div className="rounded-2xl overflow-hidden border border-white/5 h-56 bg-surface/60 relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center">
+              <div className="rounded-2xl overflow-hidden border border-gray-200 h-56 bg-gray-50 relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-gray-800 to-gray-900 flex items-center justify-center">
                   <div className="text-center">
                     <MapPin size={32} className="text-accent mx-auto mb-2" />
                     <p className="text-white/50 text-sm font-body">Banasree, Rampura</p>

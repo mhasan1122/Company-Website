@@ -13,15 +13,16 @@ const words = ["We Build Software", "That Shapes the Future"];
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-20 sm:pt-24 bg-white">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-primary via-[#0d1a3a] to-primary" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(0,212,255,0.08),transparent)]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-white via-[#FFE8EC] to-white" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_90%_55%_at_50%_-15%,rgba(200,16,46,0.14),transparent_55%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_80%_60%,rgba(227,24,55,0.08),transparent_50%)]" />
       <HeroParticles />
 
-      {/* Glow orbs */}
-      <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-violet/5 rounded-full blur-3xl pointer-events-none" />
+      {/* Glow orbs — stronger accent wash */}
+      <div className="absolute top-1/4 left-[12%] w-[28rem] h-[28rem] bg-accent/14 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse-slow" />
+      <div className="absolute bottom-1/4 right-[10%] w-[26rem] h-[26rem] bg-violet/12 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse-slow [animation-delay:1.2s]" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 text-center">
         {/* Floating badge */}
@@ -37,7 +38,7 @@ export default function Hero() {
 
         {/* Headline */}
         <motion.h1
-          className="font-heading font-bold text-white leading-tight mb-6"
+          className="font-heading font-bold text-gray-900 leading-tight mb-6"
           style={{ fontSize: "clamp(2.5rem, 6vw, 5rem)" }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -78,7 +79,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.9 }}
         >
           Custom software development, IT consulting, and digital transformation —{" "}
-          <span className="text-white/70">delivered globally from Dhaka, Bangladesh.</span>
+          <span className="text-gray-700">delivered globally from Dhaka, Bangladesh.</span>
         </motion.p>
 
         {/* CTAs */}
@@ -107,7 +108,7 @@ export default function Hero() {
           {["React", "Next.js", "Flutter", "Python", "AWS", "AI/ML"].map((tech) => (
             <span
               key={tech}
-              className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/40 text-xs font-body"
+              className="px-3 py-1 rounded-full bg-gray-100 border border-gray-200 text-gray-500 text-xs font-body"
             >
               {tech}
             </span>
@@ -122,12 +123,12 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 1.8 }}
       >
-        <span className="text-white/30 text-xs font-body tracking-widest uppercase">Scroll</span>
+        <span className="text-gray-400 text-xs font-body tracking-widest uppercase">Scroll</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
         >
-          <ChevronDown size={20} className="text-white/30" />
+          <ChevronDown size={20} className="text-gray-400" />
         </motion.div>
       </motion.div>
     </section>

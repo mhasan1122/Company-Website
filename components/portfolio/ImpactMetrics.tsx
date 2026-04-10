@@ -20,7 +20,7 @@ export default function ImpactMetrics({ impact }: ImpactMetricsProps) {
           transition={{ duration: 0.5, delay: i * 0.1 }}
         >
           <TrendingUp size={20} className="text-accent mx-auto mb-3" />
-          <p className="text-white font-heading font-semibold text-sm leading-snug">{item}</p>
+          <p className="text-text font-heading font-semibold text-sm leading-snug">{item}</p>
         </motion.div>
       ))}
     </div>

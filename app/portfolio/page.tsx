@@ -12,8 +12,8 @@ export default function PortfolioPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-16 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(123,47,255,0.08),transparent)]" />
+      <section className="relative pt-32 pb-16 overflow-hidden bg-white">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(200,16,46,0.08),transparent)]" />
 
         {/* Floating geometric shapes */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -25,7 +25,7 @@ export default function PortfolioPage() {
           ].map((shape, i) => (
             <div
               key={i}
-              className="absolute border border-white/10 rounded-2xl animate-float"
+              className="absolute border border-accent/10 rounded-2xl animate-float"
               style={{
                 width: shape.size,
                 height: shape.size,
@@ -41,11 +41,11 @@ export default function PortfolioPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 text-center relative">
-          <span className="inline-block text-violet text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-violet/20 bg-violet/5">
+          <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-accent/20 bg-accent/5">
             Case Studies
           </span>
           <h1
-            className="font-heading font-bold text-white mb-6 leading-tight"
+            className="font-heading font-bold text-gray-900 mb-6 leading-tight"
             style={{ fontSize: "clamp(2.5rem, 6vw, 5rem)" }}
           >
             Our Work,{" "}

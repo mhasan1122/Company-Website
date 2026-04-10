@@ -19,8 +19,8 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function Services() {
   return (
-    <section className="py-24 md:py-32 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_50%_100%,rgba(123,47,255,0.05),transparent)]" />
+    <section className="py-24 md:py-32 relative overflow-hidden bg-white">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_50%_100%,rgba(200,16,46,0.04),transparent)]" />
       <div className="max-w-7xl mx-auto px-6 relative">
         <SectionHeading
           overline="What We Build"
@@ -35,26 +35,21 @@ export default function Services() {
             return (
               <motion.div
                 key={service.id}
-                className={`group relative p-6 rounded-2xl bg-gradient-to-br ${service.color} border border-white/5 hover:border-accent/20 transition-all duration-300 cursor-pointer`}
-                style={{ boxShadow: "0 0 0 rgba(0,212,255,0)" }}
+                className="group relative p-6 rounded-2xl bg-white border border-gray-200 shadow-[0_1px_3px_rgba(0,0,0,0.06),0_4px_16px_rgba(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-1.5 hover:border-accent/30 hover:shadow-[0_8px_32px_rgba(200,16,46,0.12)] cursor-pointer"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                whileHover={{
-                  y: -6,
-                  boxShadow: "0 0 30px rgba(0, 212, 255, 0.15)",
-                }}
               >
                 {/* Glow on hover */}
                 <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/0 to-accent/0 group-hover:from-accent/3 group-hover:to-transparent transition-all duration-500" />
 
                 <div className="relative">
-                  <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-4 group-hover:border-accent/30 group-hover:bg-accent/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-xl bg-accent/8 border border-accent/15 flex items-center justify-center mb-4 group-hover:border-accent/30 group-hover:bg-accent/12 transition-all duration-300">
                     <Icon size={22} className="text-accent" />
                   </div>
 
-                  <h3 className="font-heading font-semibold text-white text-lg mb-2 group-hover:text-accent transition-colors duration-200">
+                  <h3 className="font-heading font-semibold text-gray-900 text-lg mb-2 group-hover:text-accent transition-colors duration-200">
                     {service.title}
                   </h3>
 
@@ -66,13 +61,13 @@ export default function Services() {
                     {service.technologies.slice(0, 3).map((tech) => (
                       <span
                         key={tech}
-                        className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] font-body"
+                        className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-gray-500 text-[10px] font-body"
                       >
                         {tech}
                       </span>
                     ))}
                     {service.technologies.length > 3 && (
-                      <span className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/30 text-[10px] font-body">
+                      <span className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-gray-400 text-[10px] font-body">
                         +{service.technologies.length - 3} more
                       </span>
                     )}

@@ -25,8 +25,8 @@ const points = [
 
 export default function WhyUs() {
   return (
-    <section className="py-24 md:py-32 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_60%_at_0%_50%,rgba(0,212,255,0.04),transparent)]" />
+    <section className="py-24 md:py-32 relative overflow-hidden bg-gray-50">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_60%_at_0%_50%,rgba(200,16,46,0.04),transparent)]" />
       <div className="max-w-7xl mx-auto px-6 relative">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left: content */}
@@ -52,7 +52,7 @@ export default function WhyUs() {
                     <CheckCircle2 size={22} className="text-accent" />
                   </div>
                   <div>
-                    <p className="font-heading font-semibold text-white text-base mb-1">
+                    <p className="font-heading font-semibold text-gray-900 text-base mb-1">
                       {point.title}
                     </p>
                     <p className="text-muted text-sm font-body leading-relaxed">
@@ -72,31 +72,31 @@ export default function WhyUs() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="relative rounded-2xl border border-white/10 bg-surface overflow-hidden p-6">
+            <div className="relative rounded-2xl border border-gray-200 bg-gray-900 overflow-hidden p-6 shadow-xl">
               {/* Terminal header */}
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-3 h-3 rounded-full bg-red-500/60" />
-                <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
-                <div className="w-3 h-3 rounded-full bg-green-500/60" />
+                <div className="w-3 h-3 rounded-full bg-red-500/80" />
+                <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
+                <div className="w-3 h-3 rounded-full bg-green-500/80" />
                 <span className="ml-2 text-white/30 text-xs font-body">kawaii-build-pipeline.yml</span>
               </div>
 
               {/* Code lines */}
               <div className="space-y-1.5 font-mono text-xs">
                 {[
-                  { line: "name: Deploy to Production", color: "text-violet-400" },
-                  { line: "on: [push, merge_request]", color: "text-muted" },
+                  { line: "name: Deploy to Production", color: "text-red-400" },
+                  { line: "on: [push, merge_request]", color: "text-gray-400" },
                   { line: "", color: "" },
                   { line: "jobs:", color: "text-accent" },
                   { line: "  build:", color: "text-yellow-400" },
-                  { line: "    runs-on: ubuntu-latest", color: "text-muted" },
-                  { line: "    steps:", color: "text-muted" },
+                  { line: "    runs-on: ubuntu-latest", color: "text-gray-400" },
+                  { line: "    steps:", color: "text-gray-400" },
                   { line: "      - uses: actions/checkout@v4", color: "text-green-400" },
-                  { line: "      - name: Install dependencies", color: "text-muted" },
+                  { line: "      - name: Install dependencies", color: "text-gray-400" },
                   { line: "        run: npm ci", color: "text-accent" },
-                  { line: "      - name: Run tests", color: "text-muted" },
+                  { line: "      - name: Run tests", color: "text-gray-400" },
                   { line: "        run: npm run test -- --coverage", color: "text-accent" },
-                  { line: "      - name: Build", color: "text-muted" },
+                  { line: "      - name: Build", color: "text-gray-400" },
                   { line: "        run: npm run build", color: "text-accent" },
                   { line: "      - name: Deploy ✓", color: "text-green-400" },
                 ].map((item, i) => (
@@ -126,24 +126,24 @@ export default function WhyUs() {
               </motion.div>
 
               {/* Glow effect */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-accent/3 to-transparent pointer-events-none rounded-2xl" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-accent/5 to-transparent pointer-events-none rounded-2xl" />
             </div>
 
             {/* Floating stats */}
             <motion.div
-              className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl bg-surface border border-white/10 shadow-xl"
+              className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl bg-white border border-gray-200 shadow-lg"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 1.2 }}
               animate={{ y: [0, -4, 0] }}
             >
-              <div className="text-xl font-heading font-bold text-white">99.9%</div>
+              <div className="text-xl font-heading font-bold text-gray-900">99.9%</div>
               <div className="text-xs text-muted font-body">Uptime SLA</div>
             </motion.div>
 
             <motion.div
-              className="absolute -top-4 -left-4 px-4 py-3 rounded-xl bg-surface border border-white/10 shadow-xl"
+              className="absolute -top-4 -left-4 px-4 py-3 rounded-xl bg-white border border-gray-200 shadow-lg"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}

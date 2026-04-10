@@ -19,7 +19,7 @@ export const testimonials: Testimonial[] = [
     country: "Bangladesh",
     flag: "🇧🇩",
     initials: "AH",
-    gradient: "from-cyan-600 to-blue-700",
+    gradient: "from-red-700 to-red-900",
   },
   {
     quote:
@@ -30,7 +30,7 @@ export const testimonials: Testimonial[] = [
     country: "Singapore",
     flag: "🇸🇬",
     initials: "SL",
-    gradient: "from-violet-600 to-purple-700",
+    gradient: "from-rose-700 to-red-800",
   },
   {
     quote:
@@ -41,7 +41,7 @@ export const testimonials: Testimonial[] = [
     country: "Bangladesh",
     flag: "🇧🇩",
     initials: "NS",
-    gradient: "from-emerald-600 to-teal-700",
+    gradient: "from-red-800 to-zinc-800",
   },
   {
     quote:
@@ -52,7 +52,7 @@ export const testimonials: Testimonial[] = [
     country: "UAE",
     flag: "🇦🇪",
     initials: "KA",
-    gradient: "from-orange-600 to-amber-700",
+    gradient: "from-red-600 to-red-800",
   },
   {
     quote:
@@ -63,7 +63,7 @@ export const testimonials: Testimonial[] = [
     country: "Bangladesh",
     flag: "🇧🇩",
     initials: "MS",
-    gradient: "from-sky-600 to-indigo-700",
+    gradient: "from-red-900 to-slate-800",
   },
   {
     quote:
@@ -74,6 +74,6 @@ export const testimonials: Testimonial[] = [
     country: "Bangladesh",
     flag: "🇧🇩",
     initials: "RK",
-    gradient: "from-pink-600 to-fuchsia-700",
+    gradient: "from-rose-700 to-red-900",
   },
 ];

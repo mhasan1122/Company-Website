@@ -24,10 +24,10 @@ export default function TechStack() {
           {doubled.map((tech, i) => (
             <div
               key={`${tech.name}-${i}`}
-              className="flex items-center gap-3 px-5 py-3 rounded-xl border border-white/8 bg-surface/60 backdrop-blur-sm hover:border-accent/20 hover:bg-accent/5 transition-all duration-200 cursor-default shrink-0 group"
+              className="flex items-center gap-3 px-5 py-3 rounded-xl border border-gray-200 bg-white hover:border-accent/30 hover:bg-accent/5 transition-all duration-200 cursor-default shrink-0 group shadow-sm"
             >
               <span className="text-xl">{tech.icon}</span>
-              <span className="text-white/60 text-sm font-body font-medium group-hover:text-white transition-colors">
+              <span className="text-gray-500 text-sm font-body font-medium group-hover:text-gray-900 transition-colors">
                 {tech.name}
               </span>
             </div>
@@ -38,7 +38,7 @@ export default function TechStack() {
   };
 
   return (
-    <section className="py-24 md:py-32 overflow-hidden">
+    <section className="py-24 md:py-32 overflow-hidden bg-gray-50">
       <div className="max-w-7xl mx-auto px-6 mb-12">
         <SectionHeading
           overline="Technologies We Master"

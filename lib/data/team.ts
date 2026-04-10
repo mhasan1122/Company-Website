@@ -26,13 +26,17 @@ export type DeptType =
   | "Mobile"
   | "Management";
 
+/** Single light-theme badge style for all departments (cards sit on white/gray-50). */
+export const deptBadgeClass =
+  "bg-accent/10 text-accent border-accent/25";
+
 export const deptColors: Record<DeptType, string> = {
-  Engineering: "bg-cyan-900/50 text-cyan-300 border-cyan-700",
-  Design: "bg-violet-900/50 text-violet-300 border-violet-700",
-  DevOps: "bg-orange-900/50 text-orange-300 border-orange-700",
-  QA: "bg-emerald-900/50 text-emerald-300 border-emerald-700",
-  Mobile: "bg-pink-900/50 text-pink-300 border-pink-700",
-  Management: "bg-sky-900/50 text-sky-300 border-sky-700",
+  Engineering: deptBadgeClass,
+  Design: deptBadgeClass,
+  DevOps: deptBadgeClass,
+  QA: deptBadgeClass,
+  Mobile: deptBadgeClass,
+  Management: deptBadgeClass,
 };
 
 export const leadership: Leader[] = [
@@ -45,7 +49,7 @@ export const leadership: Leader[] = [
     github: "#",
     avatar: "/images/team/ceo.jpg",
     initials: "RI",
-    gradient: "from-cyan-500 to-blue-600",
+    gradient: "from-red-500 to-red-700",
   },
   {
     name: "Fatema Akter",
@@ -56,7 +60,7 @@ export const leadership: Leader[] = [
     github: "#",
     avatar: "/images/team/cto.jpg",
     initials: "FA",
-    gradient: "from-violet-500 to-purple-600",
+    gradient: "from-rose-600 to-red-700",
   },
   {
     name: "Tanvir Ahmed",
@@ -67,7 +71,7 @@ export const leadership: Leader[] = [
     github: "#",
     avatar: "/images/team/head-design.jpg",
     initials: "TA",
-    gradient: "from-emerald-500 to-teal-600",
+    gradient: "from-red-700 to-zinc-700",
   },
   {
     name: "Nusrat Jahan",
@@ -78,7 +82,7 @@ export const leadership: Leader[] = [
     github: "#",
     avatar: "/images/team/head-client.jpg",
     initials: "NJ",
-    gradient: "from-orange-500 to-pink-600",
+    gradient: "from-red-600 to-rose-700",
   },
 ];
 

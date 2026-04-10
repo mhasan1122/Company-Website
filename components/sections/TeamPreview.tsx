@@ -11,7 +11,7 @@ export default function TeamPreview() {
   const preview = leadership.slice(0, 4);
 
   return (
-    <section className="py-24 md:py-32 bg-surface/30">
+    <section className="py-24 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-16">
           <SectionHeading
@@ -31,12 +31,12 @@ export default function TeamPreview() {
           {preview.map((leader, i) => (
             <motion.div
               key={leader.name}
-              className="group p-6 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 hover:shadow-glow-cyan transition-all duration-300"
+              className="group p-6 rounded-2xl border border-gray-200 bg-white hover:border-accent/30 transition-all duration-300 shadow-sm"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              whileHover={{ y: -4 }}
+              whileHover={{ y: -4, boxShadow: "0 8px 32px rgba(200,16,46,0.10)" }}
             >
               {/* Avatar */}
               <div className="relative mb-4">
@@ -47,7 +47,7 @@ export default function TeamPreview() {
                 </div>
               </div>
 
-              <h3 className="font-heading font-semibold text-white text-base mb-0.5">
+              <h3 className="font-heading font-semibold text-gray-900 text-base mb-0.5">
                 {leader.name}
               </h3>
               <p className="text-muted text-xs font-body mb-4">{leader.title}</p>

@@ -25,7 +25,7 @@ export const services: Service[] = [
       "Legacy system modernization",
     ],
     technologies: ["React", "Node.js", "Python", "PostgreSQL", "AWS", "Docker"],
-    color: "from-cyan-500/10 to-blue-500/10",
+    color: "from-red-600/10 to-red-800/10",
   },
   {
     id: "mobile-apps",
@@ -42,7 +42,7 @@ export const services: Service[] = [
       "IoT-connected mobile apps",
     ],
     technologies: ["Flutter", "React Native", "Swift", "Kotlin", "Firebase", "REST APIs"],
-    color: "from-violet-500/10 to-purple-500/10",
+    color: "from-rose-600/10 to-red-700/10",
   },
   {
     id: "web-development",
@@ -59,7 +59,7 @@ export const services: Service[] = [
       "Progressive web apps (PWA)",
     ],
     technologies: ["Next.js", "React", "Laravel", "Vue.js", "MySQL", "Redis"],
-    color: "from-emerald-500/10 to-teal-500/10",
+    color: "from-red-700/10 to-zinc-700/10",
   },
   {
     id: "ai-ml",
@@ -76,7 +76,7 @@ export const services: Service[] = [
       "Intelligent process automation (RPA)",
     ],
     technologies: ["Python", "TensorFlow", "PyTorch", "FastAPI", "scikit-learn", "OpenAI API"],
-    color: "from-orange-500/10 to-amber-500/10",
+    color: "from-red-500/10 to-red-900/10",
   },
   {
     id: "cloud-devops",
@@ -93,7 +93,7 @@ export const services: Service[] = [
       "Monitoring and observability",
     ],
     technologies: ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform", "GitHub Actions"],
-    color: "from-sky-500/10 to-indigo-500/10",
+    color: "from-red-800/10 to-slate-700/10",
   },
   {
     id: "it-consulting",
@@ -110,6 +110,6 @@ export const services: Service[] = [
       "Agile process coaching",
     ],
     technologies: ["Business Analysis", "System Architecture", "Agile/Scrum", "TOGAF", "ITIL"],
-    color: "from-pink-500/10 to-rose-500/10",
+    color: "from-rose-700/10 to-red-600/10",
   },
 ];

@@ -10,7 +10,7 @@ const featured = getFeaturedProjects();
 
 export default function FeaturedProjects() {
   return (
-    <section className="py-24 md:py-32 bg-surface/30">
+    <section className="py-24 md:py-32 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-16">
           <SectionHeading
@@ -30,12 +30,12 @@ export default function FeaturedProjects() {
           {featured.map((project, i) => (
             <motion.div
               key={project.id}
-              className="group relative rounded-2xl overflow-hidden border border-white/5 hover:border-white/10 transition-all duration-300"
+              className="group relative rounded-2xl overflow-hidden border border-gray-200 hover:border-accent/20 transition-all duration-300 bg-white shadow-sm"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.15 }}
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -6, boxShadow: "0 8px 32px rgba(200,16,46,0.10)" }}
             >
               {/* Gradient background */}
               <div className={`relative h-56 bg-gradient-to-br ${project.gradient} overflow-hidden`}>
@@ -56,7 +56,7 @@ export default function FeaturedProjects() {
                 </div>
                 {/* Year */}
                 <div className="absolute top-4 right-4">
-                  <span className="text-white/40 text-xs font-body">{project.year}</span>
+                  <span className="text-white/60 text-xs font-body">{project.year}</span>
                 </div>
                 {/* Hover overlay */}
                 <motion.div
@@ -72,8 +72,8 @@ export default function FeaturedProjects() {
               </div>
 
               {/* Content */}
-              <div className="p-6 bg-surface/60 backdrop-blur-sm">
-                <h3 className="font-heading font-semibold text-white text-lg mb-2 group-hover:text-accent transition-colors duration-200">
+              <div className="p-6 bg-white">
+                <h3 className="font-heading font-semibold text-gray-900 text-lg mb-2 group-hover:text-accent transition-colors duration-200">
                   {project.title}
                 </h3>
                 <p className="text-muted text-sm font-body leading-relaxed mb-4 line-clamp-2">
@@ -83,7 +83,7 @@ export default function FeaturedProjects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] font-body"
+                      className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-gray-500 text-[10px] font-body"
                     >
                       {tag}
                     </span>

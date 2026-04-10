@@ -31,7 +31,7 @@ export default function SectionHeading({
         </span>
       )}
       <h2
-        className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white leading-tight"
+        className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-gray-900 leading-tight"
         style={{ fontSize: "clamp(1.8rem, 4vw, 3rem)" }}
       >
         {title}

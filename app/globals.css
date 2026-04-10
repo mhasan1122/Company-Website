@@ -5,12 +5,12 @@
 /* ─── Tailwind v4 theme tokens ─────────────────────────────────────────────── */
 @theme {
   /* Colors */
-  --color-primary:   #0A0F1E;
-  --color-accent:    #00D4FF;
-  --color-violet:    #7B2FFF;
-  --color-surface:   #111827;
-  --color-surface-2: #1E293B;
-  --color-text:      #F1F5F9;
+  --color-primary:   #FFFFFF;
+  --color-accent:    #C8102E;
+  --color-violet:    #E31837;
+  --color-surface:   #F8FAFC;
+  --color-surface-2: #F1F5F9;
+  --color-text:      #0F172A;
   --color-muted:     #64748B;
 
   /* Fonts */
@@ -18,12 +18,12 @@
   --font-body:    'DM Sans', sans-serif;
 
   /* Box shadows */
-  --shadow-glow-cyan:    0 0 30px rgba(0, 212, 255, 0.15);
-  --shadow-glow-violet:  0 0 30px rgba(123, 47, 255, 0.15);
-  --shadow-glow-cyan-md: 0 0 60px rgba(0, 212, 255, 0.25);
+  --shadow-glow-cyan:    0 0 30px rgba(200, 16, 46, 0.12);
+  --shadow-glow-violet:  0 0 30px rgba(227, 24, 55, 0.12);
+  --shadow-glow-cyan-md: 0 0 60px rgba(200, 16, 46, 0.20);
 
   /* Background images */
-  --background-image-hero-gradient: linear-gradient(135deg, #0A0F1E 0%, #0d1a3a 50%, #0A0F1E 100%);
+  --background-image-hero-gradient: linear-gradient(135deg, #FFFFFF 0%, #FFF5F6 50%, #FFFFFF 100%);
 }
 
 /* ─── Base styles ─────────────────────────────────────────────────────────── */
@@ -33,12 +33,12 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #0A0F1E;
+  background-color: #FFFFFF;
 }
 
 body {
-  background-color: #0A0F1E;
-  color: #F1F5F9;
+  background-color: #FFFFFF;
+  color: #0F172A;
   font-family: 'DM Sans', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -52,7 +52,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ─── Custom utility classes ──────────────────────────────────────────────── */
 .text-gradient {
-  background: linear-gradient(135deg, #00D4FF, #7B2FFF);
+  background: linear-gradient(135deg, #C8102E, #E31837);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -70,7 +70,7 @@ h1, h2, h3, h4, h5, h6 {
   inset: 0;
   padding: 1px;
   border-radius: inherit;
-  background: linear-gradient(135deg, #00D4FF, #7B2FFF);
+  background: linear-gradient(135deg, #C8102E, #E31837);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
@@ -109,9 +109,9 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ─── Pulse ring ──────────────────────────────────────────────────────────── */
 @keyframes pulse-ring {
-  0%   { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.4); }
-  70%  { box-shadow: 0 0 0 15px rgba(0, 212, 255, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0); }
+  0%   { box-shadow: 0 0 0 0 rgba(200, 16, 46, 0.3); }
+  70%  { box-shadow: 0 0 0 15px rgba(200, 16, 46, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(200, 16, 46, 0); }
 }
 
 .pulse-ring {
@@ -119,20 +119,20 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ─── Glow helpers ────────────────────────────────────────────────────────── */
-.glow-cyan   { box-shadow: 0 0 30px rgba(0, 212, 255, 0.2); }
-.glow-violet { box-shadow: 0 0 30px rgba(123, 47, 255, 0.2); }
+.glow-cyan   { box-shadow: 0 4px 20px rgba(200, 16, 46, 0.15); }
+.glow-violet { box-shadow: 0 4px 20px rgba(227, 24, 55, 0.15); }
 
 /* ─── Scrollbar ───────────────────────────────────────────────────────────── */
 ::-webkit-scrollbar       { width: 6px; }
-::-webkit-scrollbar-track { background: #0A0F1E; }
-::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #334155; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
 
 /* ─── Grid mesh background ────────────────────────────────────────────────── */
 .grid-mesh {
   background-image:
-    linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(200, 16, 46, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200, 16, 46, 0.04) 1px, transparent 1px);
   background-size: 50px 50px;
 }
 
@@ -149,3 +149,12 @@ h1, h2, h3, h4, h5, h6 {
 /* ─── No scrollbar utility ────────────────────────────────────────────────── */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ─── Card shadow ─────────────────────────────────────────────────────────── */
+.card-shadow {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.card-shadow-hover {
+  box-shadow: 0 4px 24px rgba(200,16,46,0.12), 0 1px 4px rgba(0,0,0,0.06);
+}

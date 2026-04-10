@@ -16,13 +16,13 @@ export default function ServicesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(0,212,255,0.08),transparent)]" />
+      <section className="relative pt-32 pb-20 overflow-hidden bg-white">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(200,16,46,0.08),transparent)]" />
         <div
           className="absolute inset-0 opacity-30"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px)",
+              "linear-gradient(rgba(200,16,46,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(200,16,46,0.03) 1px, transparent 1px)",
             backgroundSize: "60px 60px",
           }}
         />
@@ -31,7 +31,7 @@ export default function ServicesPage() {
             What We Offer
           </span>
           <h1
-            className="font-heading font-bold text-white mb-6 leading-tight"
+            className="font-heading font-bold text-gray-900 mb-6 leading-tight"
             style={{ fontSize: "clamp(2.5rem, 6vw, 5rem)" }}
           >
             End-to-End{" "}
@@ -50,7 +50,7 @@ export default function ServicesPage() {
       <ServicesPageClient />
 
       {/* Process section */}
-      <section className="py-24 md:py-32 bg-surface/30">
+      <section className="py-24 md:py-32 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
             overline="How We Work"
@@ -72,10 +72,10 @@ export default function ServicesPage() {
                 {i < 5 && (
                   <div className="hidden lg:block absolute top-10 left-full w-full h-px bg-gradient-to-r from-accent/20 to-transparent z-10 -translate-y-0.5" />
                 )}
-                <div className="p-5 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-300 hover:shadow-glow-cyan text-center h-full">
+                <div className="p-5 rounded-2xl border border-gray-200 bg-white hover:border-accent/20 transition-all duration-300 hover:shadow-[0_4px_20px_rgba(200,16,46,0.10)] text-center h-full shadow-sm">
                   <div className="text-3xl mb-3">{phase.icon}</div>
                   <div className="text-accent text-xs font-heading font-bold mb-1">{phase.step}</div>
-                  <h3 className="font-heading font-semibold text-white text-sm mb-2">{phase.title}</h3>
+                  <h3 className="font-heading font-semibold text-gray-900 text-sm mb-2">{phase.title}</h3>
                   <p className="text-muted text-xs font-body leading-relaxed">{phase.desc}</p>
                 </div>
               </div>
