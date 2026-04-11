@@ -17,12 +17,9 @@ export default function Hero() {
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-white via-[#FFE8EC] to-white" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_90%_55%_at_50%_-15%,rgba(200,16,46,0.14),transparent_55%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_80%_60%,rgba(227,24,55,0.08),transparent_50%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_58%_34%_at_50%_62%,rgba(227,24,55,0.05),transparent_60%)]" />
       <HeroParticles />
-
-      {/* Glow orbs — stronger accent wash */}
-      <div className="absolute top-1/4 left-[12%] w-[28rem] h-[28rem] bg-accent/14 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse-slow" />
-      <div className="absolute bottom-1/4 right-[10%] w-[26rem] h-[26rem] bg-violet/12 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse-slow [animation-delay:1.2s]" />
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,rgba(255,255,255,0)_16%,rgba(255,255,255,0)_84%,#fff_100%)]" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 text-center">
         {/* Floating badge */}
