@@ -25,7 +25,7 @@ export default function PortfolioPage() {
           ].map((shape, i) => (
             <div
               key={i}
-              className="absolute border border-white/10 rounded-2xl animate-float"
+              className="absolute border border-white/10 rounded-none animate-float"
               style={{
                 width: shape.size,
                 height: shape.size,
@@ -41,7 +41,7 @@ export default function PortfolioPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 text-center relative">
-          <span className="inline-block text-violet text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-violet/20 bg-violet/5">
+          <span className="inline-block text-violet text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-none border border-violet/20 bg-violet/5">
             Case Studies
           </span>
           <h1

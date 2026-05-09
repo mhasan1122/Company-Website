@@ -16,7 +16,7 @@ const codeLines = [
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center pt-16 px-6">
+    <div className="min-h-screen flex items-center justify-center pt-20 px-6">
       <div className="max-w-2xl w-full text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -45,11 +45,11 @@ export default function NotFound() {
           </div>
 
           {/* Code block */}
-          <div className="p-6 rounded-2xl border border-white/5 bg-surface/60 text-left mb-8 font-mono text-sm">
+          <div className="p-6 rounded-none border border-white/5 bg-surface/60 text-left mb-8 font-mono text-sm shadow-square">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-3 h-3 rounded-full bg-red-500/60" />
-              <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
-              <div className="w-3 h-3 rounded-full bg-green-500/60" />
+              <div className="w-3 h-3 rounded-none bg-red-500/60" />
+              <div className="w-3 h-3 rounded-none bg-yellow-500/60" />
+              <div className="w-3 h-3 rounded-none bg-green-500/60" />
               <span className="ml-2 text-white/20 text-xs font-body">error.log</span>
             </div>
             {codeLines.map((line, i) => (

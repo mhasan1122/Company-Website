@@ -60,7 +60,7 @@ export default function Lightbox({ images, currentIndex, isOpen, onClose }: Ligh
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.9 }}
               transition={{ duration: 0.2 }}
-              className="relative aspect-video bg-surface rounded-2xl overflow-hidden"
+              className="relative aspect-video bg-surface rounded-none overflow-hidden shadow-square-lg"
             >
               <div
                 className={`w-full h-full bg-gradient-to-br ${images[index]?.src || "from-slate-800 to-slate-900"} flex items-center justify-center`}
@@ -73,7 +73,7 @@ export default function Lightbox({ images, currentIndex, isOpen, onClose }: Ligh
 
             <button
               onClick={onClose}
-              className="absolute -top-4 -right-4 w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-white/60 hover:text-white hover:bg-white/10 transition-colors"
+              className="absolute -top-4 -right-4 w-10 h-10 rounded-none bg-surface border border-white/10 flex items-center justify-center text-white/60 hover:text-white hover:bg-white/10 transition-colors"
               aria-label="Close lightbox"
             >
               <X size={18} />
@@ -83,14 +83,14 @@ export default function Lightbox({ images, currentIndex, isOpen, onClose }: Ligh
               <>
                 <button
                   onClick={handlePrev}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 border border-white/10 flex items-center justify-center text-white hover:bg-white/10 transition-colors"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-none bg-black/50 border border-white/10 flex items-center justify-center text-white hover:bg-white/10 transition-colors"
                   aria-label="Previous image"
                 >
                   <ChevronLeft size={20} />
                 </button>
                 <button
                   onClick={handleNext}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 border border-white/10 flex items-center justify-center text-white hover:bg-white/10 transition-colors"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-none bg-black/50 border border-white/10 flex items-center justify-center text-white hover:bg-white/10 transition-colors"
                   aria-label="Next image"
                 >
                   <ChevronRight size={20} />
@@ -103,7 +103,7 @@ export default function Lightbox({ images, currentIndex, isOpen, onClose }: Ligh
                 <button
                   key={i}
                   onClick={() => setIndex(i)}
-                  className={`w-2 h-2 rounded-full transition-all ${i === index ? "bg-accent w-4" : "bg-white/20"}`}
+                  className={`w-2 h-2 rounded-none transition-all ${i === index ? "bg-accent w-4" : "bg-white/20"}`}
                   aria-label={`Go to image ${i + 1}`}
                 />
               ))}

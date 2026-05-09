@@ -29,13 +29,13 @@ export default function AboutClient({ milestones }: { milestones: Milestone[] })
               transition={{ duration: 0.5, delay: i * 0.1 }}
             >
               {/* Dot */}
-              <div className="absolute left-0 md:left-1/2 w-10 h-10 rounded-full bg-gradient-to-br from-accent to-violet flex items-center justify-center shrink-0 z-10 -translate-x-0 md:-translate-x-1/2">
+              <div className="absolute left-0 md:left-1/2 w-10 h-10 rounded-none bg-gradient-to-br from-accent to-violet flex items-center justify-center shrink-0 z-10 -translate-x-0 md:-translate-x-1/2">
                 <span className="text-white font-heading font-bold text-[10px]">{m.year.slice(2)}</span>
               </div>
 
               {/* Content — offset for mobile */}
               <div className={`ml-14 md:ml-0 md:w-[calc(50%-2rem)] ${isLeft ? "md:pr-8 md:text-right" : "md:pl-8"}`}>
-                <div className="p-5 rounded-xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-200">
+                <div className="p-5 rounded-none border border-white/5 bg-surface/60 hover:border-accent/20 shadow-square hover:shadow-square-accent transition-all duration-200">
                   <div className="flex items-center gap-2 mb-2 flex-wrap">
                     <span className="text-accent text-xs font-heading font-bold">{m.year}</span>
                     <h3 className="font-heading font-semibold text-white text-sm">{m.title}</h3>

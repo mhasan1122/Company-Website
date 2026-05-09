@@ -32,7 +32,7 @@ export default function ScreenshotGallery({ screenshots }: ScreenshotGalleryProp
         {screenshots.map((screenshot, i) => (
           <motion.button
             key={i}
-            className={`relative aspect-video rounded-xl overflow-hidden border border-white/5 hover:border-accent/20 bg-gradient-to-br ${screenshot.gradient} group cursor-zoom-in transition-all duration-200`}
+            className={`relative aspect-video rounded-none overflow-hidden border border-white/5 hover:border-accent/20 bg-gradient-to-br ${screenshot.gradient} group cursor-zoom-in shadow-square hover:shadow-square-accent transition-all duration-200`}
             onClick={() => openLightbox(i)}
             whileHover={{ scale: 1.02 }}
             initial={{ opacity: 0, y: 20 }}

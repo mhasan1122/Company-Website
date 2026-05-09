@@ -48,7 +48,7 @@ export default function TeamPage() {
           {Array.from({ length: 40 }).map((_, i) => (
             <div
               key={i}
-              className="absolute w-1 h-1 rounded-full bg-white/20"
+              className="absolute w-1 h-1 rounded-none bg-white/20"
               style={{
                 left: `${Math.random() * 100}%`,
                 top: `${Math.random() * 100}%`,
@@ -60,7 +60,7 @@ export default function TeamPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 text-center relative">
-          <span className="inline-block text-violet text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-violet/20 bg-violet/5">
+          <span className="inline-block text-violet text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-none border border-violet/20 bg-violet/5">
             Our Team
           </span>
           <h1
@@ -135,7 +135,7 @@ export default function TeamPage() {
       {/* Join CTA */}
       <section className="py-16 md:py-24 bg-surface/30">
         <div className="max-w-3xl mx-auto px-6 text-center">
-          <div className="p-10 rounded-2xl border border-white/5 bg-gradient-to-br from-accent/5 to-violet/5">
+          <div className="p-10 rounded-none border border-white/5 bg-gradient-to-br from-accent/5 to-violet/5 shadow-square">
             <h2 className="font-heading font-bold text-white text-2xl md:text-3xl mb-3">
               Want to Work With Us?
             </h2>

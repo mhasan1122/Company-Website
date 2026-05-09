@@ -35,7 +35,7 @@ export default function Services() {
             return (
               <motion.div
                 key={service.id}
-                className={`group relative p-6 rounded-2xl bg-gradient-to-br ${service.color} border border-white/5 hover:border-accent/20 transition-all duration-300 cursor-pointer`}
+                className={`group relative p-6 rounded-none bg-gradient-to-br ${service.color} border border-white/5 hover:border-accent/20 shadow-square hover:shadow-square-accent transition-all duration-300 cursor-pointer`}
                 style={{ boxShadow: "0 0 0 rgba(0,212,255,0)" }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -47,10 +47,10 @@ export default function Services() {
                 }}
               >
                 {/* Glow on hover */}
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/0 to-accent/0 group-hover:from-accent/3 group-hover:to-transparent transition-all duration-500" />
+                <div className="absolute inset-0 rounded-none bg-gradient-to-br from-accent/0 to-accent/0 group-hover:from-accent/3 group-hover:to-transparent transition-all duration-500" />
 
                 <div className="relative">
-                  <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-4 group-hover:border-accent/30 group-hover:bg-accent/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-none bg-white/5 border border-white/10 flex items-center justify-center mb-4 group-hover:border-accent/30 group-hover:bg-accent/10 transition-all duration-300">
                     <Icon size={22} className="text-accent" />
                   </div>
 
@@ -66,13 +66,13 @@ export default function Services() {
                     {service.technologies.slice(0, 3).map((tech) => (
                       <span
                         key={tech}
-                        className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] font-body"
+                        className="px-2 py-0.5 rounded-none bg-white/5 border border-white/10 text-white/50 text-[10px] font-body"
                       >
                         {tech}
                       </span>
                     ))}
                     {service.technologies.length > 3 && (
-                      <span className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/30 text-[10px] font-body">
+                      <span className="px-2 py-0.5 rounded-none bg-white/5 border border-white/10 text-white/30 text-[10px] font-body">
                         +{service.technologies.length - 3} more
                       </span>
                     )}

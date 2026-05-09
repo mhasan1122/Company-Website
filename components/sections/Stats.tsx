@@ -31,7 +31,7 @@ export default function Stats() {
                 </span>
               </div>
               <span className="text-muted text-xs md:text-sm font-body">{stat.label}</span>
-              <div className="mt-2 w-8 h-0.5 bg-gradient-to-r from-accent to-violet rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="mt-2 w-8 h-0.5 bg-gradient-to-r from-accent to-violet rounded-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </motion.div>
           ))}
         </div>

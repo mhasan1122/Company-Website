@@ -13,20 +13,19 @@ const words = ["We Build Software", "That Shapes the Future"];
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-20">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-primary via-[#0d1a3a] to-primary" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(0,212,255,0.08),transparent)]" />
+      <div className="absolute inset-0 bg-primary" />
       <HeroParticles />
 
       {/* Glow orbs */}
-      <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-violet/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-accent/5 rounded-none blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-violet/5 rounded-none blur-3xl pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 text-center">
         {/* Floating badge */}
         <motion.div
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/20 bg-accent/5 text-accent text-xs font-heading font-semibold tracking-wide mb-8"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-none border border-accent/20 bg-accent/5 text-accent text-xs font-heading font-semibold tracking-wide mb-8"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
@@ -107,7 +106,7 @@ export default function Hero() {
           {["React", "Next.js", "Flutter", "Python", "AWS", "AI/ML"].map((tech) => (
             <span
               key={tech}
-              className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/40 text-xs font-body"
+              className="px-4 py-2 rounded-none bg-white/5 border border-white/10 text-white/55 text-base md:text-lg font-body font-medium tracking-wide"
             >
               {tech}
             </span>

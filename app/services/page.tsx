@@ -27,7 +27,7 @@ export default function ServicesPage() {
           }}
         />
         <div className="max-w-7xl mx-auto px-6 text-center relative">
-          <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-accent/20 bg-accent/5">
+          <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-none border border-accent/20 bg-accent/5">
             What We Offer
           </span>
           <h1
@@ -72,7 +72,7 @@ export default function ServicesPage() {
                 {i < 5 && (
                   <div className="hidden lg:block absolute top-10 left-full w-full h-px bg-gradient-to-r from-accent/20 to-transparent z-10 -translate-y-0.5" />
                 )}
-                <div className="p-5 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-300 hover:shadow-glow-cyan text-center h-full">
+                <div className="p-5 rounded-none border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-300 shadow-square hover:shadow-square-accent text-center h-full">
                   <div className="text-3xl mb-3">{phase.icon}</div>
                   <div className="text-accent text-xs font-heading font-bold mb-1">{phase.step}</div>
                   <h3 className="font-heading font-semibold text-white text-sm mb-2">{phase.title}</h3>

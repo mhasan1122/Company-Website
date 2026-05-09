@@ -15,11 +15,11 @@ const projectTypes = [
 ];
 
 const budgetRanges = [
-  "Under $5,000",
-  "$5,000 – $15,000",
-  "$15,000 – $50,000",
-  "$50,000 – $100,000",
-  "$100,000+",
+  "Under ৳5,000",
+  "৳5,000 – ৳15,000",
+  "৳15,000 – ৳50,000",
+  "৳50,000 – ৳100,000",
+  "৳100,000+",
   "Not sure yet",
 ];
 
@@ -39,12 +39,12 @@ export default function ContactForm() {
   if (formState === "success") {
     return (
       <motion.div
-        className="h-full flex flex-col items-center justify-center p-10 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 text-center"
+        className="h-full flex flex-col items-center justify-center p-10 rounded-none border border-emerald-500/20 bg-emerald-500/5 text-center shadow-square"
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.4 }}
       >
-        <div className="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center mb-4">
+        <div className="w-16 h-16 rounded-none bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center mb-4">
           <CheckCircle2 size={32} className="text-emerald-400" />
         </div>
         <h3 className="font-heading font-bold text-white text-xl mb-2">Message Sent!</h3>
@@ -62,7 +62,7 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="p-6 md:p-8 rounded-2xl border border-white/5 bg-surface/60">
+    <div className="p-6 md:p-8 rounded-none border border-white/5 bg-surface/60 shadow-square">
       <h2 className="font-heading font-bold text-white text-xl mb-2">Tell Us About Your Project</h2>
       <p className="text-muted text-sm font-body mb-8">
         Fill in the details below and we&apos;ll get back to you with a free consultation.
@@ -79,7 +79,7 @@ export default function ContactForm() {
               type="text"
               required
               placeholder="Your name"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+              className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
             />
           </div>
           <div>
@@ -91,7 +91,7 @@ export default function ContactForm() {
               type="email"
               required
               placeholder="you@company.com"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+              className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
             />
           </div>
         </div>
@@ -104,7 +104,7 @@ export default function ContactForm() {
             id="phone"
             type="tel"
             placeholder="+880 1XX XXXX XXXX"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
+            className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200"
           />
         </div>
 
@@ -116,7 +116,7 @@ export default function ContactForm() {
             <select
               id="project-type"
               required
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
+              className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
             >
               <option value="" className="bg-surface">Select type...</option>
               {projectTypes.map((t) => (
@@ -130,7 +130,7 @@ export default function ContactForm() {
             </label>
             <select
               id="budget"
-              className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
+              className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 appearance-none"
             >
               <option value="" className="bg-surface">Select range...</option>
               {budgetRanges.map((r) => (
@@ -149,14 +149,14 @@ export default function ContactForm() {
             required
             rows={5}
             placeholder="Tell us about your project — what are you building, what problem does it solve, and what's your timeline?"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 resize-none leading-relaxed"
+            className="w-full px-4 py-3 rounded-none bg-white/5 border border-white/10 text-white text-sm font-body placeholder:text-white/20 focus:outline-none focus:border-accent/50 focus:bg-accent/5 transition-all duration-200 resize-none leading-relaxed"
           />
         </div>
 
         <button
           type="submit"
           disabled={formState === "loading"}
-          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-r from-accent to-violet text-white font-heading font-semibold text-sm hover:opacity-90 hover:shadow-[0_0_30px_rgba(0,212,255,0.3)] disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-300"
+          className="w-full flex items-center justify-center gap-2 py-4 rounded-none bg-accent text-primary font-heading font-semibold text-sm hover:opacity-90 hover:shadow-square-accent disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-300"
         >
           {formState === "loading" ? (
             <>

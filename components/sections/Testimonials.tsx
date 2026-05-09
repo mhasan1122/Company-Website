@@ -27,7 +27,7 @@ export default function Testimonials() {
           {duplicated.map((t, i) => (
             <div
               key={i}
-              className="w-80 shrink-0 p-6 rounded-2xl border border-white/5 bg-surface/60 backdrop-blur-sm relative"
+              className="w-80 shrink-0 p-6 rounded-none border border-white/5 bg-surface/60 backdrop-blur-sm relative shadow-square"
             >
               <Quote size={24} className="text-accent/30 mb-3" />
               <p className="text-white/70 text-sm font-body leading-relaxed mb-4 line-clamp-4">
@@ -35,7 +35,7 @@ export default function Testimonials() {
               </p>
               <div className="flex items-center gap-3">
                 <div
-                  className={`w-10 h-10 rounded-full bg-gradient-to-br ${t.gradient} flex items-center justify-center text-white font-heading font-bold text-sm shrink-0`}
+                  className={`w-10 h-10 rounded-none bg-gradient-to-br ${t.gradient} flex items-center justify-center text-white font-heading font-bold text-sm shrink-0`}
                 >
                   {t.initials}
                 </div>

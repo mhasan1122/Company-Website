@@ -24,7 +24,7 @@ export default function TechStack() {
           {doubled.map((tech, i) => (
             <div
               key={`${tech.name}-${i}`}
-              className="flex items-center gap-3 px-5 py-3 rounded-xl border border-white/8 bg-surface/60 backdrop-blur-sm hover:border-accent/20 hover:bg-accent/5 transition-all duration-200 cursor-default shrink-0 group"
+              className="flex items-center gap-3 px-5 py-3 rounded-none border border-white/8 bg-surface/60 backdrop-blur-sm hover:border-accent/20 hover:bg-accent/5 shadow-square hover:shadow-square-accent transition-all duration-200 cursor-default shrink-0 group"
             >
               <span className="text-xl">{tech.icon}</span>
               <span className="text-white/60 text-sm font-body font-medium group-hover:text-white transition-colors">

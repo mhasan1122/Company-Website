@@ -13,7 +13,7 @@ const layers = [
 
 export default function ArchDiagram() {
   return (
-    <div className="p-6 rounded-2xl border border-white/5 bg-surface/60">
+    <div className="p-6 rounded-none border border-white/5 bg-surface/60 shadow-square">
       <h4 className="text-white/40 text-xs font-heading font-semibold uppercase tracking-widest mb-6">
         Tech Architecture
       </h4>
@@ -21,7 +21,7 @@ export default function ArchDiagram() {
         {layers.map((layer, i) => (
           <div key={layer.label} className="flex items-center gap-2 shrink-0">
             <motion.div
-              className={`px-4 py-3 rounded-xl border ${layer.color} text-center min-w-[100px]`}
+              className={`px-4 py-3 rounded-none border ${layer.color} text-center min-w-[100px]`}
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}

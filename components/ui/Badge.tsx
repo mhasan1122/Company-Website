@@ -27,7 +27,7 @@ export default function Badge({
 }: BadgeProps) {
   return (
     <span
-      className={`inline-flex items-center rounded-full font-body font-medium ${variantMap[variant]} ${sizeMap[size]} ${className}`}
+      className={`inline-flex items-center rounded-none font-body font-medium ${variantMap[variant]} ${sizeMap[size]} ${className}`}
     >
       {label}
     </span>

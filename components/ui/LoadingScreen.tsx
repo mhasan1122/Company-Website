@@ -28,11 +28,11 @@ export default function LoadingScreen() {
           >
             <div className="relative w-16 h-16">
               <motion.div
-                className="absolute inset-0 bg-gradient-to-br from-accent to-violet rounded-2xl"
+                className="absolute inset-0 bg-accent rounded-none"
                 animate={{ rotate: [0, 90, 180, 270, 360] }}
                 transition={{ duration: 1.2, ease: "easeInOut" }}
               />
-              <div className="absolute inset-1 bg-primary rounded-xl flex items-center justify-center">
+              <div className="absolute inset-1 bg-primary rounded-none flex items-center justify-center">
                 <span className="text-accent font-heading font-bold text-2xl">K</span>
               </div>
             </div>
@@ -49,7 +49,7 @@ export default function LoadingScreen() {
               {[0, 1, 2].map((i) => (
                 <motion.div
                   key={i}
-                  className="w-1.5 h-1.5 rounded-full bg-accent"
+                  className="w-1.5 h-1.5 rounded-none bg-accent"
                   animate={{ opacity: [0.3, 1, 0.3], scale: [0.8, 1.2, 0.8] }}
                   transition={{ duration: 0.8, repeat: Infinity, delay: i * 0.15 }}
                 />

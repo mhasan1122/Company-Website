@@ -31,7 +31,7 @@ export default function TeamPreview() {
           {preview.map((leader, i) => (
             <motion.div
               key={leader.name}
-              className="group p-6 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 hover:shadow-glow-cyan transition-all duration-300"
+              className="group p-6 rounded-none border border-white/5 bg-surface/60 hover:border-accent/20 shadow-square hover:shadow-square-accent transition-all duration-300"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -41,7 +41,7 @@ export default function TeamPreview() {
               {/* Avatar */}
               <div className="relative mb-4">
                 <div
-                  className={`w-16 h-16 rounded-full bg-gradient-to-br ${leader.gradient} flex items-center justify-center text-white font-heading font-bold text-xl group-hover:ring-2 group-hover:ring-accent/40 transition-all duration-300`}
+                  className={`w-16 h-16 rounded-none bg-gradient-to-br ${leader.gradient} flex items-center justify-center text-white font-heading font-bold text-xl group-hover:ring-2 group-hover:ring-accent/40 transition-all duration-300`}
                 >
                   {leader.initials}
                 </div>

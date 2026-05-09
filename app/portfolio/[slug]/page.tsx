@@ -90,7 +90,7 @@ export default async function CaseStudyPage({
           </Link>
 
           <div className="flex flex-wrap items-center gap-3 mb-6">
-            <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white/80 text-xs font-body font-medium">
+            <span className="px-3 py-1 rounded-none bg-white/10 backdrop-blur-sm border border-white/20 text-white/80 text-xs font-body font-medium">
               {project.category}
             </span>
             <span className="text-white/40 text-xs font-body">{project.year}</span>
@@ -153,17 +153,17 @@ export default async function CaseStudyPage({
             The <span className="text-gradient">Challenge</span>
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="p-6 rounded-2xl border border-white/5 bg-surface/40">
+            <div className="p-6 rounded-none border border-white/5 bg-surface/40 shadow-square">
               <p className="text-white/70 font-body leading-relaxed">
                 {project.challenge ?? "The client faced a significant technical challenge that required innovative solutions and careful architectural planning. The existing system was unable to scale and lacked the features needed to support their growing business."}
               </p>
             </div>
-            <div className="p-6 rounded-2xl border border-white/5 bg-surface/40">
+            <div className="p-6 rounded-none border border-white/5 bg-surface/40 shadow-square">
               <h4 className="text-white/40 text-xs font-heading font-semibold uppercase tracking-widest mb-4">Key Challenges</h4>
               <ul className="space-y-3">
                 {["Scalability limitations in existing system", "Complex data management requirements", "Need for real-time processing capabilities", "Integration with multiple third-party services"].map((c, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <div className="w-1.5 h-1.5 rounded-full bg-red-400 mt-2 shrink-0" />
+                    <div className="w-1.5 h-1.5 rounded-none bg-red-400 mt-2 shrink-0" />
                     <span className="text-white/60 text-sm font-body">{c}</span>
                   </li>
                 ))}
@@ -178,7 +178,7 @@ export default async function CaseStudyPage({
             Our <span className="text-gradient">Solution</span>
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="lg:col-span-2 p-6 rounded-2xl border border-white/5 bg-surface/40">
+            <div className="lg:col-span-2 p-6 rounded-none border border-white/5 bg-surface/40 shadow-square">
               <p className="text-white/70 font-body leading-relaxed mb-6">
                 {project.solution ?? "We designed a comprehensive solution that addressed all the core challenges. Our approach combined modern architecture patterns with proven technologies to deliver a system that not only solved the immediate problem but was built to scale."}
               </p>
@@ -195,11 +195,11 @@ export default async function CaseStudyPage({
               )}
             </div>
             <div className="space-y-4">
-              <div className="p-5 rounded-2xl border border-white/5 bg-surface/40">
+              <div className="p-5 rounded-none border border-white/5 bg-surface/40 shadow-square">
                 <h4 className="text-white/40 text-xs font-heading font-semibold uppercase tracking-widest mb-3">Tech Stack</h4>
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
-                    <span key={tag} className="px-2.5 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-body">
+                    <span key={tag} className="px-2.5 py-1 rounded-none bg-accent/10 border border-accent/20 text-accent text-xs font-body">
                       {tag}
                     </span>
                   ))}
@@ -246,7 +246,7 @@ export default async function CaseStudyPage({
         </section>
 
         {/* CTA */}
-        <section className="py-12 px-8 rounded-2xl border border-white/5 bg-gradient-to-br from-accent/5 to-violet/5 text-center">
+        <section className="py-12 px-8 rounded-none border border-white/5 bg-gradient-to-br from-accent/5 to-violet/5 text-center shadow-square">
           <p className="text-muted text-sm font-body mb-2">Have a similar project in mind?</p>
           <h3 className="font-heading font-bold text-white text-2xl mb-6">
             Let&apos;s <span className="text-gradient">Talk</span>

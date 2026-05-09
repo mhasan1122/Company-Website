@@ -28,21 +28,21 @@ export default function GlowButton({
   disabled = false,
 }: GlowButtonProps) {
   const sizeClasses = {
-    sm: "px-4 py-2 text-sm",
+    sm: "px-5 py-2.5 text-base",
     md: "px-6 py-3 text-sm",
     lg: "px-8 py-4 text-base",
   };
 
   const variantClasses = {
     primary:
-      "bg-gradient-to-r from-accent to-violet text-white font-semibold hover:shadow-[0_0_30px_rgba(0,212,255,0.4)] hover:scale-105",
+      "bg-accent text-primary font-semibold hover:shadow-square-accent hover:scale-[1.02]",
     ghost:
-      "border border-white/20 text-white hover:border-accent/50 hover:bg-white/5 hover:shadow-[0_0_20px_rgba(0,212,255,0.15)]",
+      "border border-white/20 text-white hover:border-accent/50 hover:bg-white/5 hover:shadow-square",
     outline:
       "relative border border-transparent bg-clip-padding text-white font-semibold",
   };
 
-  const baseClasses = `inline-flex items-center gap-2 rounded-full font-body transition-all duration-300 cursor-pointer ${sizeClasses[size]} ${variantClasses[variant]} ${disabled ? "opacity-50 cursor-not-allowed" : ""} ${className}`;
+  const baseClasses = `inline-flex items-center gap-2 rounded-none font-body transition-all duration-300 cursor-pointer ${sizeClasses[size]} ${variantClasses[variant]} ${disabled ? "opacity-50 cursor-not-allowed" : ""} ${className}`;
 
   const content = (
     <motion.span
@@ -51,7 +51,7 @@ export default function GlowButton({
       whileTap={disabled ? {} : { scale: 0.97 }}
     >
       {variant === "outline" && (
-        <span className="absolute inset-0 rounded-full bg-gradient-to-r from-accent to-violet opacity-0 hover:opacity-10 transition-opacity duration-300" />
+        <span className="absolute inset-0 rounded-none bg-accent opacity-0 hover:opacity-10 transition-opacity duration-300" />
       )}
       {children}
     </motion.span>

@@ -72,12 +72,12 @@ export default function WhyUs() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="relative rounded-2xl border border-white/10 bg-surface overflow-hidden p-6">
+            <div className="relative rounded-none border border-white/10 bg-surface overflow-hidden p-6 shadow-square">
               {/* Terminal header */}
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-3 h-3 rounded-full bg-red-500/60" />
-                <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
-                <div className="w-3 h-3 rounded-full bg-green-500/60" />
+                <div className="w-3 h-3 rounded-none bg-red-500/60" />
+                <div className="w-3 h-3 rounded-none bg-yellow-500/60" />
+                <div className="w-3 h-3 rounded-none bg-green-500/60" />
                 <span className="ml-2 text-white/30 text-xs font-body">kawaii-build-pipeline.yml</span>
               </div>
 
@@ -115,23 +115,23 @@ export default function WhyUs() {
 
               {/* Status bar */}
               <motion.div
-                className="mt-6 flex items-center gap-2 px-3 py-2 rounded-lg bg-green-500/10 border border-green-500/20"
+                className="mt-6 flex items-center gap-2 px-3 py-2 rounded-none bg-green-500/10 border border-green-500/20"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: 1.8 }}
               >
-                <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+                <div className="w-2 h-2 rounded-none bg-green-400 animate-pulse" />
                 <span className="text-green-400 text-xs font-body">Pipeline passed · Deployed to production</span>
               </motion.div>
 
               {/* Glow effect */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-accent/3 to-transparent pointer-events-none rounded-2xl" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-accent/3 to-transparent pointer-events-none rounded-none" />
             </div>
 
             {/* Floating stats */}
             <motion.div
-              className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl bg-surface border border-white/10 shadow-xl"
+              className="absolute -bottom-4 -right-4 px-4 py-3 rounded-none bg-surface border border-white/10 shadow-square"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
@@ -143,7 +143,7 @@ export default function WhyUs() {
             </motion.div>
 
             <motion.div
-              className="absolute -top-4 -left-4 px-4 py-3 rounded-xl bg-surface border border-white/10 shadow-xl"
+              className="absolute -top-4 -left-4 px-4 py-3 rounded-none bg-surface border border-white/10 shadow-square"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}

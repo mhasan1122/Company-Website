@@ -54,7 +54,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-6 relative">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-full border border-accent/20 bg-accent/5">
+              <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-4 px-3 py-1 rounded-none border border-accent/20 bg-accent/5">
                 Our Story
               </span>
               <h1
@@ -85,7 +85,7 @@ export default function AboutPage() {
               ].map((stat) => (
                 <div
                   key={stat.label}
-                  className="p-6 rounded-2xl border border-white/5 bg-surface/60 text-center"
+                  className="p-6 rounded-none border border-white/5 bg-surface/60 text-center shadow-square"
                 >
                   <div className={`font-heading font-bold text-3xl mb-1 ${stat.color}`}>
                     {stat.value}
@@ -124,7 +124,7 @@ export default function AboutPage() {
                 desc: "Quality first. Client success above all. Continuous learning. Radical transparency. Long-term thinking over short-term gains.",
               },
             ].map((item, i) => (
-              <div key={i} className="p-6 rounded-2xl border border-white/5 bg-surface/40">
+              <div key={i} className="p-6 rounded-none border border-white/5 bg-surface/40 shadow-square">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="font-heading font-semibold text-white text-lg mb-3">{item.title}</h3>
                 <p className="text-muted text-sm font-body leading-relaxed">{item.desc}</p>
@@ -175,7 +175,7 @@ export default function AboutPage() {
             <span className="text-white font-semibold">Kawaii Group</span> —
             a diversified holding company with interests in technology, media, and education.
           </p>
-          <span className="px-4 py-1.5 rounded-full border border-white/10 bg-white/3 text-white/50 text-xs font-body shrink-0">
+          <span className="px-4 py-1.5 rounded-none border border-white/10 bg-white/3 text-white/50 text-xs font-body shrink-0">
             Kawaii Group
           </span>
         </div>

@@ -13,7 +13,7 @@ export default function ImpactMetrics({ impact }: ImpactMetricsProps) {
       {impact.map((item, i) => (
         <motion.div
           key={i}
-          className="p-6 rounded-2xl border border-accent/20 bg-accent/5 text-center"
+          className="p-6 rounded-none border border-accent/20 bg-accent/5 text-center shadow-square"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

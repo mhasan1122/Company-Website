@@ -12,7 +12,7 @@ interface CultureCardProps {
 export default function CultureCard({ icon, title, description, index }: CultureCardProps) {
   return (
     <motion.div
-      className="group p-6 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-300 text-center"
+      className="group p-6 rounded-none border border-white/5 bg-surface/60 hover:border-accent/20 shadow-square hover:shadow-square-accent transition-all duration-300 text-center"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}

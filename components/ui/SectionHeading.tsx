@@ -26,7 +26,7 @@ export default function SectionHeading({
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
       {overline && (
-        <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-3 px-3 py-1 rounded-full border border-accent/20 bg-accent/5">
+        <span className="inline-block text-accent text-xs font-heading font-semibold tracking-[0.2em] uppercase mb-3 px-3 py-1 rounded-none border border-accent/20 bg-accent/5">
           {overline}
         </span>
       )}

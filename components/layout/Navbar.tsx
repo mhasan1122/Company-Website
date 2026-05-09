@@ -54,16 +54,16 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="relative w-8 h-8">
-              <div className="absolute inset-0 bg-gradient-to-br from-accent to-violet rounded-lg rotate-12 group-hover:rotate-45 transition-transform duration-500" />
-              <div className="absolute inset-0.5 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-accent font-heading font-bold text-xs">K</span>
+          <Link href="/" className="flex items-center gap-2.5 group">
+            <div className="relative w-9 h-9">
+              <div className="absolute inset-0 bg-accent rounded-none rotate-12 group-hover:rotate-45 transition-transform duration-500" />
+              <div className="absolute inset-0.5 bg-primary rounded-none flex items-center justify-center">
+                <span className="text-accent font-heading font-bold text-sm">K</span>
               </div>
             </div>
-            <span className="font-heading font-bold text-lg text-white">
+            <span className="font-heading font-bold text-xl text-white">
               Kawaii<span className="text-accent">.</span>
             </span>
           </Link>
@@ -79,7 +79,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`relative px-4 py-2 text-sm font-body font-medium rounded-full transition-colors duration-200 ${
+                  className={`relative px-4 py-2 text-base font-body font-medium rounded-none transition-colors duration-200 ${
                     isActive
                       ? "text-accent"
                       : "text-white/60 hover:text-white"
@@ -88,7 +88,7 @@ export default function Navbar() {
                   {isActive && (
                     <motion.span
                       layoutId="nav-indicator"
-                      className="absolute inset-0 rounded-full bg-accent/10 border border-accent/20"
+                      className="absolute inset-0 rounded-none bg-accent/10 border border-accent/20"
                       transition={{ type: "spring", bounce: 0.25, duration: 0.4 }}
                     />
                   )}
@@ -129,14 +129,14 @@ export default function Navbar() {
               onClick={() => setMobileOpen(false)}
             />
             <motion.div
-              className="fixed top-0 right-0 bottom-0 z-50 w-72 bg-surface border-l border-white/5 flex flex-col p-6"
+              className="fixed top-0 right-0 bottom-0 z-50 w-72 bg-surface border-l border-white/5 flex flex-col p-6 shadow-square-lg"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 30, stiffness: 300 }}
             >
               <div className="flex items-center justify-between mb-8">
-                <span className="font-heading font-bold text-lg text-white">
+                <span className="font-heading font-bold text-xl text-white">
                   Kawaii<span className="text-accent">.</span>
                 </span>
                 <button
@@ -158,7 +158,7 @@ export default function Navbar() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className={`px-4 py-3 rounded-xl text-sm font-body font-medium transition-colors duration-200 ${
+                      className={`px-4 py-3 rounded-none text-base font-body font-medium transition-colors duration-200 ${
                         isActive
                           ? "bg-accent/10 text-accent border border-accent/20"
                           : "text-white/60 hover:text-white hover:bg-white/5"

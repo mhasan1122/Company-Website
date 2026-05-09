@@ -12,7 +12,7 @@ interface LeaderCardProps {
 export default function LeaderCard({ leader, index }: LeaderCardProps) {
   return (
     <motion.div
-      className="group relative p-6 md:p-8 rounded-2xl border border-white/5 bg-surface/60 hover:border-accent/20 transition-all duration-300"
+      className="group relative p-6 md:p-8 rounded-none border border-white/5 bg-surface/60 hover:border-accent/20 shadow-square hover:shadow-square-accent transition-all duration-300"
       style={{ boxShadow: "0 0 0 rgba(0,212,255,0)" }}
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -24,7 +24,7 @@ export default function LeaderCard({ leader, index }: LeaderCardProps) {
         {/* Avatar */}
         <div className="shrink-0">
           <div
-            className={`w-28 h-28 rounded-full bg-gradient-to-br ${leader.gradient} flex items-center justify-center text-white font-heading font-bold text-3xl group-hover:ring-4 group-hover:ring-accent/30 group-hover:ring-offset-2 group-hover:ring-offset-surface transition-all duration-300`}
+            className={`w-28 h-28 rounded-none bg-gradient-to-br ${leader.gradient} flex items-center justify-center text-white font-heading font-bold text-3xl group-hover:ring-4 group-hover:ring-accent/30 group-hover:ring-offset-2 group-hover:ring-offset-surface transition-all duration-300`}
           >
             {leader.initials}
           </div>
@@ -42,14 +42,14 @@ export default function LeaderCard({ leader, index }: LeaderCardProps) {
             <div className="flex items-center gap-2">
               <a
                 href={leader.linkedin}
-                className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-accent hover:border-accent/30 transition-all duration-200"
+                className="w-9 h-9 rounded-none bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-accent hover:border-accent/30 transition-all duration-200"
                 aria-label={`${leader.name} on LinkedIn`}
               >
                 <FaLinkedin size={16} />
               </a>
               <a
                 href={leader.github}
-                className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-white hover:border-white/30 transition-all duration-200"
+                className="w-9 h-9 rounded-none bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-white hover:border-white/30 transition-all duration-200"
                 aria-label={`${leader.name} on GitHub`}
               >
                 <FaGithub size={16} />
@@ -63,7 +63,7 @@ export default function LeaderCard({ leader, index }: LeaderCardProps) {
             {leader.skills.map((skill) => (
               <span
                 key={skill}
-                className="px-3 py-1 rounded-full bg-accent/5 border border-accent/15 text-accent text-xs font-body"
+                className="px-3 py-1 rounded-none bg-accent/5 border border-accent/15 text-accent text-xs font-body"
               >
                 {skill}
               </span>

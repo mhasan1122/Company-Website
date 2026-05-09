@@ -14,7 +14,7 @@ export default function PortfolioClient() {
   return (
     <div>
       {/* Sticky filter bar */}
-      <div className="sticky top-16 z-40 bg-primary/90 backdrop-blur-md border-b border-white/5 py-4">
+      <div className="sticky top-20 z-40 bg-primary/90 backdrop-blur-md border-b border-white/5 py-4">
         <div className="max-w-7xl mx-auto px-6">
           <ProjectFilter active={activeCategory} onChange={setActiveCategory} />
         </div>

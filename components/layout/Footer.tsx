@@ -42,8 +42,8 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4 group w-fit">
               <div className="relative w-8 h-8">
-                <div className="absolute inset-0 bg-gradient-to-br from-accent to-violet rounded-lg rotate-12 group-hover:rotate-45 transition-transform duration-500" />
-                <div className="absolute inset-0.5 bg-primary rounded-md flex items-center justify-center">
+                <div className="absolute inset-0 bg-accent rounded-none rotate-12 group-hover:rotate-45 transition-transform duration-500" />
+                <div className="absolute inset-0.5 bg-primary rounded-none flex items-center justify-center">
                   <span className="text-accent font-heading font-bold text-xs">K</span>
                 </div>
               </div>
@@ -60,7 +60,7 @@ export default function Footer() {
                   key={label}
                   href={href}
                   aria-label={label}
-                  className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-accent hover:border-accent/30 hover:bg-accent/5 transition-all duration-200"
+                  className="w-9 h-9 rounded-none bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-accent hover:border-accent/30 hover:bg-accent/5 transition-all duration-200"
                 >
                   <Icon size={16} />
                 </a>
